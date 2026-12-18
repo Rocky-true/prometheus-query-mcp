@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 272" width="100%" role="img" aria-label="Prometheus MCP 架构图">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1 L7 4 L1 7 Z" fill="#52525B"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="718" height="270" rx="12" fill="#F7F7F8" stroke="#E2E4E8"/>
+  <g font-family="'PingFang SC','Microsoft YaHei',system-ui,sans-serif">
+    <text x="40" y="34" font-size="16" font-weight="600" fill="#171717">Prometheus MCP：单进程直连 + 硬限制</text>
+
+    <rect x="40" y="96" width="120" height="56" rx="8" fill="#EFEFF2" stroke="#D9DEE7"/>
+    <text x="52" y="120" font-size="14" font-weight="500" fill="#171717">Trae</text>
+    <text x="52" y="138" font-size="12" fill="#52525B">MCP + Bearer</text>
+
+    <rect x="220" y="84" width="290" height="80" rx="8" fill="#E5FFF2" stroke="#0FDC78"/>
+    <text x="232" y="110" font-size="14" font-weight="500" fill="#004D26">prom-mcp :8080/mcp</text>
+    <text x="232" y="132" font-size="12" fill="#004D26">FastMCP 4 工具 · 硬限制 · 熔断</text>
+    <text x="232" y="150" font-size="12" fill="#004D26">可选静态 token；无审批 / 审计 / 限流</text>
+
+    <rect x="570" y="96" width="110" height="56" rx="8" fill="#EFEFF2" stroke="#D9DEE7"/>
+    <text x="582" y="120" font-size="14" font-weight="500" fill="#171717">Prometheus</text>
+    <text x="582" y="138" font-size="12" fill="#52525B">:9090</text>
+
+    <path d="M160 124 L218 124" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <path d="M510 124 L568 124" fill="none" stroke="#52525B" stroke-width="1.5" stroke-linecap="round" marker-end="url(#arrow)"/>
+
+    <text x="40" y="208" font-size="12" fill="#52525B">Trae 直接配 URL，不需要代理、JWT、审批或数据库；可选 MCP_AUTH_TOKEN 做静态 Bearer 校验</text>
+    <text x="40" y="226" font-size="12" fill="#52525B">metrics 走 :9101；Prometheus 地址、账密、黑名单、点数 / 时间窗上限都在 .env 里</text>
+  </g>
+</svg>

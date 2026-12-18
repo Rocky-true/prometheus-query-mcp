@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prometheus": {
+      "type": "http",
+      "url": "http://172.16.11.250:8080/mcp"
+    }
+  }
+}
